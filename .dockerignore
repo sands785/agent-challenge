@@ -9,7 +9,8 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment files
+# Environment files — never ship secrets into images
+.env
 .env.local
 .env.example
 .env.*.local
